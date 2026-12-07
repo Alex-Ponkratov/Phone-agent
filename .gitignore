@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+*.exe
+
+# Локальные настройки и рабочие файлы
+config.json
+workspace/
+
+# Логи и снимки
+*.log
+screen.png
+shot_*.png
+
+# ОС
+.DS_Store
+Thumbs.db
+desktop.ini
