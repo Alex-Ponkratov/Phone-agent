@@ -1,4 +1,4 @@
-# Сборка PhoneAgent.exe
+﻿# Сборка PhoneAgent.exe
 $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
 
