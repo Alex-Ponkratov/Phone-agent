@@ -1,8 +1,21 @@
 # Phone Agent
 
-**AI-агент, который управляет вашим Android-телефоном по USB — обычными словами на русском.**
+<p align="center">
+  <img src="icon.png" width="110" alt="Phone Agent">
+</p>
+
+<p align="center"><b>AI-агент, который управляет вашим Android-телефоном по USB — обычными словами на русском.</b></p>
+
+<p align="center">
+  <a href="#возможности">Возможности</a> ·
+  <a href="#как-это-работает">Как это работает</a> ·
+  <a href="#установка">Установка</a> ·
+  <a href="#быстрый-старт">Быстрый старт</a> ·
+  <a href="#ограничения">Ограничения</a>
+</p>
 
 Вы пишете: «открой настройки и включи Wi-Fi» — агент сам смотрит экран телефона, открывает нужный раздел, нажимает кнопки и отчитывается о результате.
+
 
 [![Windows](https://img.shields.io/badge/platform-Windows%2010%2F11-0b7285?style=flat-square)](#требования)
 [![Python](https://img.shields.io/badge/python-3.10%2B-3776ab?style=flat-square)](#установка-из-исходников)
@@ -281,6 +294,7 @@ Phone-agent/
 ├── config.example.json # пример конфигурации
 ├── requirements.txt    # Python-зависимости
 ├── icon.ico            # иконка приложения
+├── icon.png            # логотип для README
 ├── make_icon.py        # генерация иконки
 ├── run.bat             # запуск из исходников без консоли
 ├── build.ps1           # сборка PhoneAgent.exe
