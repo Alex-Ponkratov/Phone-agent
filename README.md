@@ -21,6 +21,8 @@
 [![Python](https://img.shields.io/badge/python-3.10%2B-3776ab?style=flat-square)](#установка-из-исходников)
 [![Android](https://img.shields.io/badge/android-7.0%2B-3ddc84?style=flat-square)](#требования)
 [![License](https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square)](LICENSE)
+[![Release](https://img.shields.io/badge/release-v1.2-2ea44f?style=flat-square)](https://github.com/Alex-Ponkratov/Phone-agent/releases/latest)
+[![Download](https://img.shields.io/badge/download-PhoneAgent--1.2--win64.zip-0b7285?style=flat-square&logo=github)](https://github.com/Alex-Ponkratov/Phone-agent/releases/latest)
 
 ---
 
@@ -132,20 +134,23 @@ python app.py
 pythonw app.py
 ```
 
-### Вариант 2. Готовый `PhoneAgent.exe`
+### Вариант 2. Готовый архив (самый простой)
 
-1. Соберите exe из исходников (или возьмите из [Releases](https://github.com/Alex-Ponkratov/Phone-agent/releases), если он там есть):
+1. Скачайте **`PhoneAgent-1.2-win64.zip`** со страницы [Releases](https://github.com/Alex-Ponkratov/Phone-agent/releases/latest).
+2. Распакуйте архив в отдельную папку, например `C:\PhoneAgent`.
+   Внутри уже лежат `PhoneAgent.exe`, `phone.py`, `phone_mcp.py`, `phone_agent.md` и `icon.ico`.
+3. Установите **adb** и **Python 3.10+**, добавьте их в `PATH` (Python запускает MCP-сервер).
+4. Установите и авторизуйте **OpenCode CLI** (см. шаг 0).
+5. Запустите `PhoneAgent.exe` — можно создать ярлык на рабочем столе.
+
+> Windows SmartScreen может предупредить о неизвестном издателе: нажмите
+> «Подробнее» → «Выполнить в любом случае». Это нормально для exe без цифровой подписи.
+
+Собрать exe самостоятельно:
 
 ```powershell
 .\build.ps1
 ```
-
-2. Положите `PhoneAgent.exe` в отдельную папку, например `C:\PhoneAgent`.
-3. Рядом должны лежать `phone.py`, `phone_mcp.py`, `phone_agent.md`, `icon.ico` — exe использует их во время работы.
-4. Убедитесь, что **adb** и **Python 3.10+** доступны в `PATH` (Python запускает MCP-сервер).
-5. Запустите `PhoneAgent.exe` — можно создать ярлык на рабочем столе.
-
-> Сборка одной командой: `build.ps1` сам ставит PyInstaller и кладёт готовый exe рядом с исходниками.
 
 ### Настройка телефона (один раз)
 
